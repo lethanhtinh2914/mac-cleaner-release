@@ -3,6 +3,15 @@
     <channel>
         <title>MacCleaner</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Thu, 03 Dec 2026 17:49:58 +0700</pubDate>
+            <sparkle:version>10001</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/lethanhtinh2914/mac-cleaner-release/releases/download/v1.0.1/MacCleaner-1.0.1-arm64.zip" length="3139849" type="application/octet-stream" sparkle:edSignature="vD2AlMgKIEF0cq62MvXilaeMxpbvoLwX85z2pxmelr5328dsnYlA6GiTkWEr8piX2Jn+Q7Cjdw5SPNxDLs9gCA=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Thu, 03 Dec 2026 17:43:41 +0700</pubDate>
             <sparkle:version>10000</sparkle:version>
