@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MacCleaner</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 03 Dec 2026 17:43:41 +0700</pubDate>
+            <sparkle:version>10000</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/lethanhtinh2914/mac-cleaner-release/releases/download/v1.0.0/MacCleaner-1.0.0-arm64.zip" length="3157824" type="application/octet-stream" sparkle:edSignature="VQH0omKaLujfyMTsZRw0A+cXA4ApGEIAwg1nPrE212k4l2NdXxzBh2R8DEts0wjN6yh+xIQ0esu+FH7L5wGJDA=="/>
+        </item>
+    </channel>
+</rss>
